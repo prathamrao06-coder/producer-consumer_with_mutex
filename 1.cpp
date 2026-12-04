@@ -8,7 +8,7 @@ void fun1(int x){
 }
 void fun2(int x){
     while(x-- > 0){
-        cout<<"Hello Nuts"<<endl;
+        cout<<"Hello Nuts"<<endl<<endl;
     }
 }
 int amount=0;
